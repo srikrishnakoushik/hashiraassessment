@@ -1,0 +1,8 @@
+<dependencies>
+    <!-- Add the org.json dependency -->
+    <dependency>
+        <groupId>org.json</groupId>
+        <artifactId>json</artifactId>
+        <version>20231013</version>
+    </dependency>
+</dependencies>
